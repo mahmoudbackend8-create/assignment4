@@ -1,0 +1,15 @@
+{
+  "name": "assignment4",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "assignment4-01117957825-mahmoudEmaira.js",
+  "scripts": {
+    "assignment4": "node --watch assignment4-01117957825-mahmoudEmaira.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
